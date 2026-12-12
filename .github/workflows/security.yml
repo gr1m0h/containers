@@ -7,20 +7,20 @@ permissions:
 
 jobs:
   osv-scan:
-    uses: gr1m0h/.github/.github/workflows/osv-scanner.yml@b5880910bb06c06c94f58a4faa31515eebcdca25 # v1.1.13
+    uses: gr1m0h/.github/.github/workflows/osv-scanner.yml@99253f73c48e6c3c4bcafe98ae297b472224268d # v1.1.22
     permissions:
       contents: read
       security-events: write
   gitleaks:
-    uses: gr1m0h/.github/.github/workflows/gitleaks.yml@b5880910bb06c06c94f58a4faa31515eebcdca25 # v1.1.13
+    uses: gr1m0h/.github/.github/workflows/gitleaks.yml@99253f73c48e6c3c4bcafe98ae297b472224268d # v1.1.22
     permissions:
       contents: read
       pull-requests: read
   dependency-review:
     if: github.event_name == 'pull_request'
-    uses: gr1m0h/.github/.github/workflows/dependency-review.yml@b5880910bb06c06c94f58a4faa31515eebcdca25 # v1.1.13
+    uses: gr1m0h/.github/.github/workflows/dependency-review.yml@99253f73c48e6c3c4bcafe98ae297b472224268d # v1.1.22
     permissions:
       contents: read
       pull-requests: write
   actionlint:
-    uses: gr1m0h/.github/.github/workflows/actions-pin-lint.yml@b5880910bb06c06c94f58a4faa31515eebcdca25 # v1.1.13
+    uses: gr1m0h/.github/.github/workflows/actions-pin-lint.yml@99253f73c48e6c3c4bcafe98ae297b472224268d # v1.1.22
