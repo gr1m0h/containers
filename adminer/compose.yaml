@@ -14,7 +14,7 @@ services:
         condition: service_healthy
 
   mysql:
-    image: mysql:26.10
+    image: mysql:26.10@sha256:b2d806b60b499a55279a781a292f057263190c4a769e81cd18af013b31ebee92
     platform: linux/x86_64
     container_name: mysql
     command: mysqld --user=root
