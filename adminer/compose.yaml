@@ -2,7 +2,7 @@ services:
   adminer:
     container_name: adminer
     hostname: adminer
-    image: adminer:6.3.1@sha256:7fee0b5a0992f5641b47d4dc788468dbf044fd0487a57500b349f135dbd65886
+    image: adminer:6.3.2@sha256:0880577b7461faa752da5b2387c208ff9fa4ce07e797c489d3ad87810ba0f2bd
     restart: always
     ports:
       - 8080:8080
